@@ -5,6 +5,8 @@ public partial class MainPage : ContentPage
     private List<PytanieZamkniete> pytania;
     private int numerPytania = 0;
 
+    private int punkty = 0;
+
     public MainPage()
     {
         InitializeComponent();
@@ -37,13 +39,38 @@ public partial class MainPage : ContentPage
 
     private void BtnDalej_Clicked(object sender, EventArgs e)
     {
+        char wybrana = PobierzWybranaOdpowiedz();
+
+        if (pytania[numerPytania].SprawdzOdpowiedz(wybrana))
+        {
+            punkty++;
+        }
+
         numerPytania++;
 
         if (numerPytania >= pytania.Count)
         {
             numerPytania = 0;
+            punkty = 0;
         }
 
+        LblPunkty.Text = $"Punkty: {punkty}";
         PokazPytanie();
+    }
+    private char PobierzWybranaOdpowiedz()
+    {
+        if (RadioA.IsChecked)
+        {
+            return 'A';
+        }
+        if (RadioB.IsChecked)
+        {
+            return 'B';
+        }
+        if (RadioC.IsChecked)
+        {
+            return 'C';
+        }
+        return ' ';
     }
 }
