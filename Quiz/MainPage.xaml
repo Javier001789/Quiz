@@ -29,7 +29,9 @@
         <Button x:Name="BtnDalej" Text="DALEJ"
                 FontSize="14" TextColor="White"
                 BackgroundColor="#512BD4"
-                HorizontalOptions="Center" />
+                HorizontalOptions="Center"
+                Clicked="BtnDalej_Clicked" />
+        
 
     </VerticalStackLayout>
 </ContentPage>
