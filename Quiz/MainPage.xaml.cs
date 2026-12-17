@@ -17,7 +17,9 @@ public partial class MainPage : ContentPage
             new PytanieZamkniete("Zwierzę na zdjęciu to", "zad2.jpg",
                 "owczarek", "wilk", "kozica", 'A'),
             new PytanieZamkniete("W odali są widoczne", "zad3.jpg",
-                "Himalaje", "Alpy", "Tatry", 'C')
+                "Himalaje", "Alpy", "Tatry", 'C'),
+            new PytanieZamkniete("Co widać na horyzoncie?", "zad3.jpg",
+                "Morze.", "Ośnieżone szczyty.", "Pustynię.", 'B')
         };
 
         PokazPytanie();
